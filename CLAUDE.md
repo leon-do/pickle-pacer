@@ -15,7 +15,7 @@ Create a website
 - clicking a pickle will remove it (and decrement the count)
 - no cap on pickles: if they fill the screen, shrink them so they all fit
 - swipe down to refresh the page
-- show "tap to add a pickle" and "shake to reset to 0" under the counter; hide them on the first tap (they come back after a shake reset)
+- show "tap to add a pickle", "tap pickle to remove" and "shake to reset to 0" under the counter; hide them on the first tap (they come back after a shake reset)
 - on desktop (mouse/trackpad), the reset hint reads "press R to reset to 0" and only a capital R (Shift+R or Caps Lock) resets the jar; lowercase r does nothing
 
 ## Files
